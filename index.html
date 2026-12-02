@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Booking Platform | Nada Akl</title>
+<meta name="description" content="Hotel booking website design, prepared for Nada Akl.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#14284b;
+    --green-700:#1f4fd1;
+    --green-200:#cfdcf5;
+    --cream:#f2f5fa;
+    --paper:#ffffff;
+    --ink:#14213d;
+    --muted:#5a6478;
+    --line:#dde3ee;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+
+  header.hero{background:var(--green-900);color:#fff;padding:72px 24px 120px;position:relative;overflow:hidden}
+  .hero-inner{max-width:1100px;margin:0 auto}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-200);font-weight:600}
+  h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(36px,6vw,64px);line-height:1.05;margin:14px 0 18px;max-width:14ch}
+  .lead{font-size:18px;color:#d6e1f5;max-width:56ch}
+  .meta{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:36px;font-size:14px}
+  .meta div span{display:block;color:var(--green-200);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .meta div strong{font-weight:600;font-size:16px}
+  .paw{position:absolute;right:-30px;bottom:-40px;width:360px;opacity:.08}
+
+  nav.pages{max-width:1100px;margin:-56px auto 0;padding:0 24px;position:relative;z-index:2}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 10px 30px rgba(20,40,75,.08)}
+  .tabs a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 18px;border-radius:999px;color:var(--ink);transition:background .2s,color .2s}
+  .tabs a:hover{background:var(--green-200)}
+  .tabs a.active{background:var(--green-700);color:#fff}
+
+  main{max-width:1100px;margin:0 auto;padding:56px 24px 40px}
+  section.page{margin-bottom:72px;scroll-margin-top:24px}
+  .page-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+  .page-head h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:var(--green-900)}
+  .page-head p{color:var(--muted);font-size:15px;max-width:60ch}
+  .num{font-size:13px;color:var(--green-700);font-weight:600;letter-spacing:.1em}
+  figure{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:0 20px 50px rgba(20,40,75,.10);cursor:zoom-in;transition:transform .25s ease}
+  figure:hover{transform:translateY(-3px)}
+  figure img{border-radius:12px;width:100%;height:auto}
+
+  footer{background:var(--green-900);color:#c9d6ee;text-align:center;padding:36px 24px;font-size:14px}
+  footer strong{color:#fff;font-weight:600}
+
+  .lightbox{position:fixed;inset:0;background:rgba(8,16,32,.92);display:none;align-items:center;justify-content:center;padding:24px;z-index:50;cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-height:92vh;width:auto;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lightbox button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+
+  @media (max-width:640px){
+    header.hero{padding:56px 20px 100px}
+    .tabs a{padding:8px 14px;font-size:14px}
+    .page-head h2{font-size:24px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Hotel booking website</div>
+    <h1>Blue Waves Hotel</h1>
+    <p class="lead">A hotel booking platform for hotels in Egypt, where guests can search for stays, explore each branch, compare offers and manage their bookings. Click any page to see it full size.</p>
+    <div class="meta">
+      <div><span>Prepared for</span><strong>Nada Akl</strong></div>
+      <div><span>Designed by</span><strong>Andrew Wageh</strong></div>
+      <div><span>Pages</span><strong>6</strong></div>
+    </div>
+  </div>
+  <svg class="paw" viewBox="0 0 100 60" fill="none" stroke="#fff" stroke-width="5" aria-hidden="true"><path d="M2 20c12-12 24-12 32 0s20 12 32 0 20-12 32 0"/><path d="M2 40c12-12 24-12 32 0s20 12 32 0 20-12 32 0"/></svg>
+</header>
+
+<nav class="pages" aria-label="Pages">
+  <div class="tabs">
+    <a href="#home" class="active">Home</a><a href="#offers">Offers & Search</a><a href="#rooms">Featured Rooms</a><a href="#gallery">Hotel Gallery</a><a href="#branch">Branch Details</a><a href="#profile">User Profile</a>
+  </div>
+</nav>
+
+<main>
+  <section class="page" id="home">
+    <div class="page-head">
+      <div><div class="num">01</div><h2>Home</h2></div>
+      <p>Full-screen hero with the main message, two clear buttons, and a booking bar for branch, room type, dates and guests.</p>
+    </div>
+    <figure><img src="images/home.png" alt="Home page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+  <section class="page" id="offers">
+    <div class="page-head">
+      <div><div class="num">02</div><h2>Offers & Search</h2></div>
+      <p>An offers slider with saved rooms, and a search bar to filter stays by branch, room type and dates.</p>
+    </div>
+    <figure><img src="images/offers.png" alt="Offers & Search page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+  <section class="page" id="rooms">
+    <div class="page-head">
+      <div><div class="num">03</div><h2>Featured Rooms</h2></div>
+      <p>Quick numbers for branches, featured rooms and saved favorites, followed by a slider of premium rooms.</p>
+    </div>
+    <figure><img src="images/rooms.png" alt="Featured Rooms page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+  <section class="page" id="gallery">
+    <div class="page-head">
+      <div><div class="num">04</div><h2>Hotel Gallery</h2></div>
+      <p>A large image viewer with thumbnails, so guests can browse the spaces and Egypt's landmarks.</p>
+    </div>
+    <figure><img src="images/gallery.png" alt="Hotel Gallery page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+  <section class="page" id="branch">
+    <div class="page-head">
+      <div><div class="num">05</div><h2>Branch Details</h2></div>
+      <p>Each branch gets its own page with a photo, location, short description and key facts like type and luxury level.</p>
+    </div>
+    <figure><img src="images/branch.png" alt="Branch Details page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+  <section class="page" id="profile">
+    <div class="page-head">
+      <div><div class="num">06</div><h2>User Profile</h2></div>
+      <p>Guests can edit their details and see their upcoming stays and booking history in one place.</p>
+    </div>
+    <figure><img src="images/profile.png" alt="User Profile page design" loading="lazy" width="800" height="500"></figure>
+  </section>
+</main>
+
+<footer>
+  Designed by <strong>Andrew Wageh</strong> for Nada Akl
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full size design">
+  <button type="button" aria-label="Close">&times;</button>
+  <img src="" alt="">
+</div>
+
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('figure img').forEach(img => {
+    img.parentElement.addEventListener('click', () => {
+      lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+  const links = document.querySelectorAll('.tabs a');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('section.page').forEach(s => obs.observe(s));
+</script>
+</body>
+</html>
